@@ -1,8 +1,28 @@
 # Enterprise Integration API
 
+![CI](https://img.shields.io/badge/CI-GitHub_Actions-2563eb)
+![.NET](https://img.shields.io/badge/.NET-10-512bd4)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-Event_Dispatch-ff6600)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Persistence-336791)
+![License](https://img.shields.io/badge/License-MIT-16a34a)
+
 A reference .NET API that demonstrates enterprise integration patterns across Dynamics 365, SAP, CRM, ERP and external REST APIs using clean boundaries and production-oriented tooling.
 
 This repository is intentionally fictional. It shows architecture, engineering discipline and integration thinking without exposing client, employer or proprietary code.
+
+## System View
+
+```mermaid
+flowchart LR
+    Client["API Client"] --> Auth["JWT Auth"]
+    Auth --> Api["ASP.NET Core API"]
+    Api --> App["Application Use Cases"]
+    App --> Domain["Domain Rules"]
+    App --> Db["PostgreSQL"]
+    App --> Cache["Redis Cache"]
+    App --> Bus["RabbitMQ Exchange"]
+    Bus --> Targets["Dynamics / SAP / CRM / ERP / REST"]
+```
 
 ## Highlights
 
@@ -16,6 +36,13 @@ This repository is intentionally fictional. It shows architecture, engineering d
 - Docker Compose for local infrastructure
 - Unit tests for domain, application and persistence behavior
 - GitHub Actions CI with build, tests and Docker image validation
+
+## What This Demonstrates
+
+- Enterprise integration boundary design across heterogeneous systems.
+- Durable job state, audit history and controlled dispatch to messaging infrastructure.
+- Clean separation between API, application, domain and infrastructure concerns.
+- Public-safe architecture storytelling using fictitious systems and payloads.
 
 ## Architecture
 

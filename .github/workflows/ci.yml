@@ -22,11 +22,17 @@ jobs:
       - name: Restore
         run: dotnet restore EnterpriseIntegrationApi.slnx
 
+      - name: Format
+        run: dotnet format EnterpriseIntegrationApi.slnx --verify-no-changes
+
       - name: Build
         run: dotnet build EnterpriseIntegrationApi.slnx --configuration Release --no-restore
 
       - name: Test
         run: dotnet test EnterpriseIntegrationApi.slnx --configuration Release --no-build --collect:"XPlat Code Coverage"
+
+      - name: Vulnerability audit
+        run: dotnet list EnterpriseIntegrationApi.slnx package --vulnerable --include-transitive
 
       - name: Docker build
         run: docker build --tag enterprise-integration-api:ci .
