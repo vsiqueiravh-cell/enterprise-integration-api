@@ -15,8 +15,7 @@ RUN dotnet restore EnterpriseIntegrationApi.slnx
 COPY . .
 RUN dotnet publish src/EnterpriseIntegration.Api/EnterpriseIntegration.Api.csproj \
     --configuration Release \
-    --output /app/publish \
-    --no-restore
+    --output /app/publish
 
 FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS runtime
 WORKDIR /app
