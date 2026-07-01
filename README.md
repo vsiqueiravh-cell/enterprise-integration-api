@@ -1,6 +1,6 @@
 # Enterprise Integration API
 
-![CI](https://img.shields.io/badge/CI-GitHub_Actions-2563eb)
+[![CI](https://github.com/vsiqueiravh-cell/enterprise-integration-api/actions/workflows/ci.yml/badge.svg)](https://github.com/vsiqueiravh-cell/enterprise-integration-api/actions/workflows/ci.yml)
 ![.NET](https://img.shields.io/badge/.NET-10-512bd4)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-Event_Dispatch-ff6600)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Persistence-336791)
@@ -148,3 +148,15 @@ The included usernames, passwords and signing key are local development defaults
 ## Why This Exists
 
 Senior engineers often cannot publish client or employer code. This project demonstrates how to communicate enterprise software experience through open, fictional, well-structured samples.
+
+## Author & Contact
+
+Built and maintained by **Victor Henrique de Siqueira**.
+
+- Email: [victor.h.siqueira@hotmail.com](mailto:victor.h.siqueira@hotmail.com)
+- Phone / WhatsApp: [+55 11 94340-3468](tel:+5511943403468)
+- GitHub: [vsiqueiravh-cell](https://github.com/vsiqueiravh-cell)
+
+## Portfolio Notice
+
+This repository is part of a public enterprise software portfolio. All systems, payloads, users, credentials and integration scenarios are fictional and created only to demonstrate architecture and engineering approach.
